@@ -3575,4 +3575,10 @@
 		<path name="recognition-headset-mic" />
 		<path name="gain-recognition-headset-mic" />
 	</path>
+
+	<path name="fm-tuner">
+		<path name="fm_radio-fm-recording" />
+		<ctl name="AudioMixer CH3 Mixer En" value="Off" />
+		<path name="gain-fm_radio-fm-recording" />
+	</path>
 </mixer>
