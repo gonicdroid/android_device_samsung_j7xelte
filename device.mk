@@ -34,7 +34,6 @@ PRODUCT_COPY_FILES += \
 
 # NFC Samsung S3NRN80
 PRODUCT_PACKAGES += \
-    NfcNci \
     Tag \
     com.android.nfc_extras \
     android.hardware.nfc@1.2-service.samsung
