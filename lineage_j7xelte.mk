@@ -47,8 +47,8 @@ PRODUCT_NAME := lineage_j7xelte
 PRODUCT_GMS_CLIENTID_BASE := android-samsung
 
 PRODUCT_BUILD_PROP_OVERRIDES += \
-    PRIVATE_BUILD_DESC="j7xelteub-user 8.1.0 M1AJQ J710MNUBS4CTF2 release-keys" \
-    PRODUCT_NAME="j7xelteub"
+    BuildDesc="j7xelteub-user 8.1.0 M1AJQ J710MNUBS4CTF2 release-keys" \
+    SystemName=j7xelteub
 
 # Set the build fingerprint
 BUILD_FINGERPRINT := samsung/j7xelteub/j7xelte:8.1.0/M1AJQ/J710MNUBS4CTF2:user/release-keys
